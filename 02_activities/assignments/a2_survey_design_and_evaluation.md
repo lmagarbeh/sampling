@@ -40,28 +40,47 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `3`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+This survey measures how people of different ages perceive and evaluate popular music, and whether those perceptions vary systematically by age. It also collects “life-course” information by asking respondents to recall their preferences at earlier ages. The goal is to estimate how much of music taste is associated with age versus other factors. 
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population
+Adults (18+) in the Greater Toronto Area whose music listening includes some exposure to popular music. 
+
+Sampling frame
+ (1) a University of Toronto email roster for UofT-affiliated students, alumni, and faculty staff, plus (2) a community partner list (libraries/community centres membership lists, local social media groups, and community organizations)
+
+ Sampling units
+Individual adults in the sampling frame.
+
+observational units
+individual adults who complete the survey
+
+Strata (age groups)
+Creating a non-overlapping age strata, e.g.: 18–24, 25–34, 35–44, 45–54, 55–64, 65+. 
+
+Sampling strategy: 
+Dividing the sampling frame into the age strata (no overlap). Within each age stratum, we will draw a simple random sample (SRS) of individuals (independent sampling in each stratum). 
+
+Allocation (how many per age stratum)
+Proportional allocation, where we sample the same proportion from each stratum (so bigger strata get larger n). 
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
+1. What is your age (in years)?
+2. How were you contacted or invited to participate in this survey? (Uoft email invitation or other channels)
+3. In the past 30 days, about how often have you listened to music?
+4. What do you think most influences your current music taste?
+5. What are your top three music genres you listen to most often right now
+6. When you were about 15–18 years old, which three genres did you listen to most?
+7.Compared to when you were 15–18, how has your attitude toward mainstream popular music changed?
+8. Thinking about “popular music” (music that is widely played on charts/streaming/radio), how would you rate your overall opinion of today’s popular music?
 9. write your question here... (optional)
 10. write your question here... (optional)
 ```
@@ -71,7 +90,44 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: 
+Cycle 33 (2018) is a cross-sectional sample survey using a stratified, probability-based design. Stratification is done at the province/census metropolitan area (CMA) level. There is  a two-stage selection process (telephone-number (landline adn cellular telephone) groups as first-stage units; one randomly selected eligible person per household as final-stage unit). Note that GSS only selects one eligible person per household to be interviewed.
+
+2. Sample size
+A field sample of approximately 50,000 units was used. About 40,000 invitation letters to the electronic questionnaire were sent, and a completion of 24,000 questionnaires was expected.
+
+3. Target population
+all persons 15 years of age and older living in the ten provinces of Canada. It excludes full-time (residing for more than six months) residents of institutions.
+
+4. Sampling frame
+A frame combining landline and cellular telephone numbers from the Census and various administrative sources with Statistics Canada’s dwelling frame. Frame records are groups of one or more phone numbers associated with the same address (or a single phone number when an address link can’t be established).
+
+5. Survey mode(s) 
+Mixed-mode: self-completed electronic questionnaire and CATI (computer-assisted telephone interviewing). Proxy reporting was not allowed; respondents could respond in English or French.
+
+6. Timeline
+Collection period for the 2018 cycle: September 4, 2018 to December 28, 2018. Reference period: past 12 months preceding the interview date.
+
+7. Response rate
+Overall response rate: 41.9%. 
+
+8. Weights
+A person-level weight is provided (WGHT_PER). Weights include adjustments to account for the “rejective sampling” of non-volunteers, and calibration so estimates represent the target population (including adjustment to independent age-sex-by-province totals). Bootstrap weights were created for design-based variance estimation.
+
+9. Data processing
+Processing used Statistics Canada’s SSPE generalized processing environment, with automated and manual edits at macro and micro levels (family, consistency, and flow edits). CATI included built-in range and flow edits, with head-office follow-up when needed.
+
+10. Cleaning, imputation, etc
+Imputation primarily used donor (nearest-neighbour style) imputation via a score function; ties were resolved by random selection among top-scoring donors. Mean imputation was used when donor imputation wasn’t possible. Imputation was carried out in nine steps (income first, then volunteering and donation-related modules).
+
+11. Sources of error
+Sampling error exists because estimates are from a sample; variance estimation used bootstrap methods/weights. Non-sampling errors described include coverage error (e.g., households without telephones or not covered by the frame), non-response (household and individual levels), response error, and processing error.
+
+12. Limitations, known biases, etc
+Key limitations include potential undercoverage of households without telephones and any households/telephone services not covered by the frame, plus non-response bias (mitigated through weighting adjustments, including additional modelling using administrative information on non-responding households). Statistics Canada also notes that changes such as the use of an electronic questionnaire can affect estimates and that results from the 2018 GSS GVP are not appropriate to compare directly with previous iterations.
+
+13. Link to documentation and any additional sources used
+https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
 ```
 
 ## Rubric
